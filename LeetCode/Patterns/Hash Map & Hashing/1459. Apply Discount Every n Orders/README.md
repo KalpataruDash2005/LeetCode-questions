@@ -8,8 +8,8 @@
 Array, Hash Table, Design
 
 ### 🚀 Performance
-- **Runtime:** 116 ms
-- **Memory:** 85.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

@@ -8,7 +8,7 @@ class Cashier {
         this.n = n;
         this.discountMultiplier = (100.0 - discount) / 100.0;
         this.customerCount = 0;
-        this.priceMap = new int[201]; // Since 1 <= products[i] <= 200
+        this.priceMap = new int[201]; 
         
         for (int i = 0; i < products.length; i++) {
             this.priceMap[products[i]] = prices[i];
