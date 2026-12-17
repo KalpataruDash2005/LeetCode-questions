@@ -8,8 +8,8 @@
 Array, Enumeration
 
 ### 🚀 Performance
-- **Runtime:** 28 ms
-- **Memory:** 161.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
