@@ -1,6 +1,3 @@
-import java.util.ArrayDeque;
-import java.util.Deque;
-
 class Solution {
     public long subArrayRanges(int[] nums) {
         int n = nums.length;
