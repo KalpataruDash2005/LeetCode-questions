@@ -8,8 +8,8 @@
 Hash Table, String, Greedy, Sorting, Counting
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 43.1 MB
 
 ---
 
