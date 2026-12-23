@@ -8,8 +8,8 @@
 Hash Table, String, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 6 ms
+- **Memory:** 46.2 MB
 
 ---
 
