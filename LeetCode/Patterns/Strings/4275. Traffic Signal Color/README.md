@@ -9,7 +9,7 @@ Math, String, Simulation
 
 ### 🚀 Performance
 - **Runtime:** 1 ms
-- **Memory:** 43 MB
+- **Memory:** 42.7 MB
 
 ---
 
