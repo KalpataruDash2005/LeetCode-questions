@@ -124,7 +124,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Word Ladder
 
 ### 📂 1-D Dynamic Programming
-- [x] [Climbing Stairs](./Java/Easy/70. Climbing Stairs/)
+- [x] [Climbing Stairs](./Java/Easy/Climbing Stairs/)
 - [ ] Min Cost Climbing Stairs
 - [ ] House Robber
 - [ ] House Robber II
