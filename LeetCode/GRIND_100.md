@@ -75,7 +75,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 ### 📂 Backtracking & Search
 - [ ] Permutations
 - [x] [Subsets](./Java/Medium/78. Subsets/)
-- [x] [Combination Sum](./Plaintext/Medium/Combination Sum/)
+- [x] [Combination Sum](./Java/Medium/39. Combination Sum/)
 - [ ] Word Search
 - [x] [Generate Parentheses](./Java/Medium/22. Generate Parentheses/)
 - [ ] Search a 2D Matrix
