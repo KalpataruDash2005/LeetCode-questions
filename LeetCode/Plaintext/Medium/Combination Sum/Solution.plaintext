@@ -1,0 +1,12 @@
+        if (i == nums.length || target < 0) {
+            return;
+        }
+
+        sub.add(nums[i]);
+        helper(nums, ans, sub, i, target - nums[i]);
+
+        sub.remove(sub.size() - 1);
+        helper(nums, ans, sub, i + 1, target);
+    }
+}
+
