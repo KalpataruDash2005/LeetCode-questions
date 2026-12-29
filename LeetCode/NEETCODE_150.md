@@ -101,7 +101,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Subsets](./Java/Medium/78. Subsets/)
 - [ ] Combination Sum
 - [ ] Permutations
-- [x] [Subsets II](./Java/Medium/90. Subsets II/)
+- [x] [Subsets II](./Java/Medium/Subsets II/)
 - [ ] Combination Sum II
 - [ ] Word Search
 - [ ] Palindrome Partitioning
