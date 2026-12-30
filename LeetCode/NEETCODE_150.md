@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 15 / 150 (10.0%)
+- **Completed:** 16 / 150 (10.7%)
 
 ---
 
@@ -102,7 +102,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Combination Sum](./Java/Medium/39. Combination Sum/)
 - [ ] Permutations
 - [x] [Subsets II](./Java/Medium/90. Subsets II/)
-- [ ] Combination Sum II
+- [x] [Combination Sum II](./Java/Medium/Combination Sum II/)
 - [ ] Word Search
 - [ ] Palindrome Partitioning
 - [ ] Letter Combinations of a Phone Number
