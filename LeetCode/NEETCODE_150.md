@@ -100,7 +100,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Backtracking
 - [x] [Subsets](./Java/Medium/78. Subsets/)
 - [x] [Combination Sum](./Java/Medium/39. Combination Sum/)
-- [x] [Permutations](./Java/Medium/Permutations/)
+- [x] [Permutations](./Java/Medium/46. Permutations/)
 - [x] [Subsets II](./Java/Medium/90. Subsets II/)
 - [x] [Combination Sum II](./Java/Medium/40. Combination Sum II/)
 - [ ] Word Search
