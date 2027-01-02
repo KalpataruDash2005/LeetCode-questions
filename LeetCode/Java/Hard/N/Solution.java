@@ -1,6 +1,5 @@
 class Solution {
     List<List<String>> ans = new ArrayList<>();
-
     public void helper(int n, int r, char[][] mat) {
         if (r == n) {
             List<String> list = new ArrayList<>();
@@ -41,12 +40,13 @@ class Solution {
         return true;
     }
 
-    public List<List<String>> solveNQueens(int n) {
+    
+    public int totalNQueens(int n) {
         char[][] mat = new char[n][n];
         for (int i = 0; i < n; i++) {
             Arrays.fill(mat[i], '.');
         }
         helper(n, 0, mat);
-        return ans;
-    }
+        return ans.size();
+    }    
 }
